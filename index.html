@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant Web</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <style>
+        @media screen and (max-width:992px) {
+            /* .product-info-group {
+                background-color: black;
+                font-weight: lighter;
+                color: aliceblue;
+            } */
+
+            .product-info-group h5 {
+                font-size: 92%;
+            }
+
+            .btn5 {
+                margin: 0px 50px;
+            }
+
+        }
+
+        @media screen and (max-width:767px) {
+            .product-info-group h5 {
+                font-size: 210%;
+            }
+
+            .PRODUCT {
+                margin: 0px 0px;
+            }
+
+            .Orchids h2 {
+                font-size: 40px;
+                position: relative;
+                top: 25px;
+            }
+
+            .column {
+                margin: 50px 0px;
+            }
+
+            .btn {
+                position: relative;
+                left: 180px;
+                top: 25px;
+                font-size: 200%;
+
+            }
+
+            .btn5 {
+                position: relative;
+                left: 25%;
+            }
+
+            .btn-blog {
+                font-size: medium;
+                top: 0px;
+                left: 0px;
+            }
+
+            .button-submit {
+                left: 0px;
+                top: 0px;
+                font-size: 125%;
+            }
+
+            .carousel-caption h5,
+            .carousel-caption p,
+            .carousel-caption a {
+                font-size: 70%;
+            }
+        }
+
+        @media screen and (max-width:1200px) {
+            .product {
+                margin: 45px 0px;
+            }
+
+            .blog-column {
+                margin-right: 100px;
+                margin-bottom: 25px;
+            }
+
+            .carousel-inner {
+                top: 40px;
+                position: relative;
+            }
+
+            .carousel-caption {
+                position: absolute;
+                top: 0px;
+                font-size: 200%;
+            }
+
+            .carousel-caption-3 {
+                position: absolute;
+                top: 18px;
+            }
+
+            .carousel-caption .btn {
+                font-size: small;
+            }
+
+            .carousel-caption-1 .btn {
+                left: 0px;
+                top: 0px;
+            }
+
+            .carousel-caption-2 .btn {
+                left: 0px;
+                top: 0px;
+            }
+
+            .carousel-caption-3 .btn {
+                left: 0px;
+                top: 0px;
+            }
+
+            footer {
+                position: relative;
+                top: 46px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav class=" navbar navbar-expand-lg navbar-light bg-light fixed-top ">
+        <div class="container">
+            <a class="navbar-brand ms-5" href="#">Plant</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 ">
+                    <li class="nav-item">
+                        <a class="nav-link active  ms-2 me-2" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active  ms-2 me-2" aria-current="page" href="Product.html">Product</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active  ms-2 me-2" aria-current="page" href="About us.html">About us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active ms-2 me-2" aria-current="page" href="Blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active   ms-2 me-2" aria-current="page" href="Contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- slide -->
+    <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+
+            <div class="carousel-item active">
+                <img src="./image/shopleaf+plant+studio.jpg" class="d-block w-100" alt="...">
+                <div class="carousel-caption carousel-caption-1 d-block">
+                    <h5>Welcome to Plant Shop</h5>
+                    <p style="margin-left: -30px;">Bringing life to your home one plant at a time</p>
+                    <a href="" class="btn btn-primary text-dark mx-4">
+                        Shop Now
+                    </a>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="./image/1297774C2.jpg" class="d-block w-100" alt="...">
+                <div class="carousel-caption carousel-caption-2 d-block">
+                    <h5 class="mx-5">Our Most Loved Plants</h5>
+                    <p>Easy to grow, hard not to love.Explore our top-rated picks.</p>
+                    <a href="" class="btn btn-primary text-dark">
+                        View Best Sellers
+                    </a>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="./image/Spring-Wallpaper-3-Fox-HazelC3.webp" class="d-block w-100" alt="...">
+                <div class="carousel-caption carousel-caption-3  d-block">
+                    <h5 class="py-4" style="margin-left: -43px">Plant Care Made Simple</h5>
+                    <p class="" style="margin-left: -73px; margin-bottom: -35px;">Step-by-step guides for
+                        happy,<br><span style="margin-left: 90px;">thriving greenery.</span></p>
+                    <a href="" class="btn btn-primary text-dark " style="margin-top: 5rem;">
+                        Read Care Tips
+                    </a>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+    <!-- product -->
+    <section class="product">
+        <div class="container PRODUCT">
+            <div class="row">
+                <div class="col-md-12 py-5">
+                    <h1>
+                        Products
+                    </h1>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="row ">
+                <div class="col-md-12 mx-4 my-2 px-4 Orchids">
+                    <h2>Orchids</h2>
+                </div>
+            </div>
+        </div>
+        <div class="container ">
+            <div class="row ">
+                <div class="col-md-3 column">
+                    <img class="img-fluid " src="image/Tabletop-Orchid-Yellow_Clay-768x960.png" alt="">
+                    <div class="product-info-group">
+                        <div class="product-info-col-1">
+                            <h5> 2 ft Yellow</h5>
+
+                        </div>
+                        <div class="product-info-col-2">
+                            <h5><del>$89</del>$67</h5>
+                        </div>
+                    </div>
+                    <p><button type="button" class="btn btn-success btn1 add-to-cart" data-name="product-20"
+                            data-price="67">Order Now</button></p>
+                </div>
+                <div class="col-md-3 column">
+                    <img class="img-fluid" src="./image/Little-Orchid-Purple_Taupe-2-768x960.png" alt="">
+                    <div class="product-info-group">
+                        <div class="profuct-info-col-1">
+                            <h5>Purple Orchid</h5>
+                        </div>
+                        <div class="product-info-col-2">
+                            <h5>$69</h5>
+                        </div>
+
+                    </div>
+                    <button type="button" class="btn btn-success btn2 add-to-cart" data-name="product-18"
+                        data-price="69">Order Now</button>
+                </div>
+                <div class="col-md-3 column">
+                    <img class="img-fluid" src="./image/Little-Orchid-White_White.png" alt="">
+                    <div class="product-info-group">
+                        <div class="product-info-col-1">
+                            <h5>White Orchid</h5>
+                        </div>
+                        <div class="product-info-col-2">
+                            <h5><del>$69</del>$57</h5>
+
+                        </div>
+                    </div>
+                    <button type="button" class="btn btn-success btn3 add-to-cart" data-name="product-19"
+                        data-price="57">Order Now</button>
+                </div>
+                <div class="col-md-3 column">
+                    <img class="img-fluid" src="./image/Tabletop-Orchid-White_Clay-768x960.png" alt="">
+                    <div class="product-info-group">
+                        <div class="product-info-col-1">
+                            <h5>2 ft White Orchid</h5>
+                        </div>
+                        <div class="product-info-col-2">
+                            <h5>$89</h5>
+                        </div>
+
+                    </div>
+                    <button type="button" class="btn btn-success btn4 add-to-cart" data-name="product-17"
+                        data-price="89">Order Now</button>
+                </div>
+            </div>
+            <div class="text-end CARD-PARENT" style="">
+                <a href="cart.html" class="btn btn-secondary card-button">view Cart</a>
+            </div>
+            <!-- second row -->
+            <div class="row rowtwo ">
+                <div class="col-md-4 column">
+                    <img class="img-fluid" src="./image/self-watering-slate-xxl-bamboo-palm.png">
+
+                    <div class="product-info-group">
+                        <div class="product-info-col-1">
+                            <h5>Bamboo Palm</h5>
+                        </div>
+                        <div class="product-info-col-2">
+                            <h5>$229-$259</h5>
+                        </div>
+
+                    </div>
+
+                    <button type="button" class="btn btn-info btn5 add-to-cart" data-name="product-27"
+                        data-price="229">Order Now</button>
+                </div>
+                <div class="col-md-4 column">
+                    <img class="img-fluid " src="./image/bloomscape_bromeliad-pineapple_medium_slate-768x922.jpg"
+                        alt="">
+                    <div class="product-info-group">
+                        <div class="product-info-col-1">
+                            <h5>Bromeliad Pineapple</h5>
+                        </div>
+                        <div class="product-info-col-2">
+                            <h5>$229-$259</h5>
+                        </div>
+
+                    </div>
+                    <button type="button" class="btn btn-info btn5 add-to-cart" data-name="product-26"
+                        data-price="229">Order Now</button>
+                </div>
+                <div class="col-md-4 column">
+                    <img class="img-fluid" src="./image/self-watering-charcoal-peace-lily.png" alt="">
+                    <div class="product-info-group">
+                        <div class="product-info-col-1">
+                            <h5>Peace Lily</h5>
+                        </div>
+                        <div class="product-info-col-2">
+                            <h5>$69-89</h5>
+                        </div>
+
+                    </div>
+                    <button type="button" class="btn btn-info btn5 add-to-cart" data-name="product-25"
+                        data-price="75">Order Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- About us -->
+    <section class="About-us p-4 m-4 ">
+        <div class="container ">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="about-image">
+                        <img src="./image/istockphoto-1390325828-612x612 About Plant.jpg" alt="" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="about-content">
+                        <h2>About Us</h2>
+                        <p>welcome from Our Website, where a lover for plants meets a passion for green living.</p>
+                        <p>We're more than just a plamnt shop - we're a community rooted in the belief that everyone can
+                            grow something beautiful. Whether you're a seasoned plant parent or just starting your
+                            journey, our mission is to help you create thriving green spaces with confidence and care.
+                        </p>
+                        <p>At Our Plant, we carefully select every plant for quality, health, and sustainability. From
+                            indoor jungle vibes to low-maintenance desk plants, we're here to make greenery easy,
+                            accessible, and inspiring.</p>
+                        <p>We also offer expert tips, care guides, and friendly advice to ensure your plants stay happy
+                            and healthy. Because we believed that when your plant thrives, so do you. </p>
+                        <p>Grow with us. Let's make the world a little greener - one plant at a time.</p>
+                        <div class="social-links">
+                            <a href=""><i class="bi bi-facebook me-2"></i></a>
+                            <a href=""><i class="bi bi-twitter-x me-2"></i></a>
+                            <a href=""><i class="bi bi-instagram me-2"></i></a>
+                            <a href=""><i class="bi bi-linkedin me-2"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Blog -->
+    <section class="Blog-section  p-5 my-5">
+        <h1 style="text-align: center; padding: 50px;">Blog And News</h1>
+        <div class="container ">
+            <div class="row ">
+                <div class="col-md-4 blog-column col-sm-6 col-12">
+                    <div class="card " style="width: 18rem;">
+                        <img src="./Blog_image/https---www.thespruce.com-best-houseplants-for-sun-4147670-2-8ec2c6cc6c784f80aa1013beadb35a35.jpg"
+                            class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Top 5 Easy Indoor Plants for Beginners</h5>
+                            <p class="card-text">Starting your jungle?These low-maintenance plants are perfect for new
+                                plant parents and thrive with minimal care.</p>
+                            <a href="./Blog-sub.html" class="btn btn-primary btn-blog">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 blog-column col-sm-6 col-12">
+                    <div class="card " style="width: 18rem;">
+                        <img src="./Blog_image/mini-succulent-container-663ff722-8f8200d7ec4341bea48bc9e4df5d33dc.jpg"
+                            class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Succulent Care: Watering & Sunlight Tips</h5>
+                            <p class="card-text">Learn how to keep your succulents healthy with simple care tricks.
+                                Avoid overwatering and master their light needs today.</p>
+                            <a href="./Blog-sub.html#secondblog" class="btn btn-primary btn-blog">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 blog-column col-sm-6 col-12">
+                    <div class="card " style="width: 18rem;">
+                        <img src="./Blog_image/Fertillizer_toolsVermicompost_for_Flower_Plants.png" class="card-img-top"
+                            alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Natural Fertilizers You Can Make at Home</h5>
+                            <p class="card-text">Skip store-bought products-discover how kitchen scraps can turn into
+                                powerful plant food for your garden or pots.</p>
+                            <a href="./Blog-sub.html#thirdblog" class="btn btn-primary btn-blog">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+    <!-- contact -->
+    <section class="contact bg-success-subtle p-5 my-5">
+        <div class="container ">
+            <div class="row">
+                <div class="col-md-6">
+                    <form>
+                        <h1 style="text-align: center;">Contact Us</h1>
+                        <p>Full Name</p>
+                        <input type="text" class="form-control mb-3 " placeholder="Your Name">
+                        <p>Email</p>
+                        <input type="email" class="form-control mb-3" placeholder="Your Email">
+                        <P>Password</P>
+                        <input type="password" class="form-control mb-3" placeholder="Your Password">
+                        <p>Message</p>
+                        <textarea name="" id="" placeholder="Your Message" class="form-control mb-3"
+                            rows="3"></textarea>
+                        <div class="col-auto">
+                            <button type="submit" class="btn btn-primary button-submit mb-3">Send</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="col-md-6">
+                    <div class="contact-map my-5 py-5">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3819.994239167632!2d96.15245417375442!3d16.776962220105922!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30c1ec8056ad85a7%3A0x2226e890ff4a0f43!2s27th%20St%2C%20Yangon!5e0!3m2!1sen!2smm!4v1753463778787!5m2!1sen!2smm"
+                            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- footer -->
+    <footer class="bg-secondary-subtle" style="margin: 50px 0px;">
+        <div class="container  pt-5">
+            <div class="row">
+                <div class="col-md-3 first-col p-3">
+                    <div class="mx-4">
+                        <h5 class="mx-5">Contact Us</h5>
+                        <p>Email:InfoPlant@gmail.com</p>
+                        <p>Phone:+959 56556<br> 56776</p>
+                        <p>Address:Your Address 155 <br>street</p>
+                    </div>
+                </div>
+                <div class="col-md-6 p-3 text-center">
+                    <h4>Quick Links</h4>
+                    <a href="./index.html">
+                        <p>Home</p>
+                    </a>
+                    <a href="./About us.html">
+                        <p>About</p>
+                    </a>
+                    <a href="./Product.html">
+                        <p>Product</p>
+                    </a>
+                    <a href="./Blog.html">
+                        <p>Blog</p>
+                    </a>
+                    <a href="./Contact.html">
+                        <p>Contact</p>
+                    </a>
+                </div>
+                <div class="col-md-3 last-col p-3">
+                    <div class="mx-5">
+                        <h4>Follow Us</h4>
+                        <div class="footer-icons d-flex gap-2" style="font-size: 21px">
+                            <p><i class="bi bi-facebook"></i>
+                            <p><i class="bi bi-twitter-x"></i></p>
+                            <p><i class="bi bi-instagram"></i></p>
+                            <p><i class="bi bi-linkedin"></i></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+        <div class="bottom-bar">
+            <p class="my-1">&copy; 2025 Plant . All rights reserved</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

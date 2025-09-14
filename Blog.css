@@ -1,0 +1,16 @@
+.Blog-section h1{
+    position: relative;
+  top:  25px;
+}
+.text-title{
+    position: relative;
+    left: 32px;
+}
+.btn-blog{
+  border: none;
+  border-radius: 10px;
+}
+.btn-blog:hover{
+  background: brown;
+  color: wheat;
+}
